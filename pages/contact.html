@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul id="menu">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./about.html">Sobre mi</a></li>
+            <li><a href="./projects.html">Proyectos y logros</a></li>
+            <li><a href="./contact.html">Contacto</a></li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact">
+            <h1>Contáctame</h1>
+            <p>Si quieres ponerte en contacto conmigo...</p>
+        </section>
+
+        <section class="contact-info">
+            <h2>Información de contacto</h2>
+            <p><strong>Email:</strong> <a href="mailto:lopezjaderson@gmail.com">lopezjaderson@gmail.com</a></p>
+            <p><strong>Teléfono:</strong> <a href="tel:+573212083527">+57 321 208 3527</a></p>
+            <p><strong>Ubicación:</strong> Florencia, Caquetá - Colombia</p>
+
+            <h3>Redes sociales</h3>
+                <ul>
+                    <li><a href="https://www.facebook.com/JadersonLopez12" target="_blank">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/jadersonlopez_/" target="_blank">Instagram</a></li>
+                    <li><a href="https://x.com/JadersonLopez" target="_blank">X (Twitter)</a></li>
+                    <li><a href="https://www.linkedin.com/in/jadersonlopezmatias/" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://github.com/Jadlopez" target="_blank">GitHub</a></li>
+                </ul>
+
+        </section>
+    </main>
+
+    <footer>
+    <p>&copy; 2025 Jaderson López Matias. Todos los derechos reservados.</p>
+    
+    <aside class="socials">
+        <a href="https://www.facebook.com/JadersonLopez12" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/jadersonlopez_/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/jadersonlopezmatias/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Jadlopez" target="_blank"><i class="fab fa-github"></i></a>
+    </aside>
+</footer>
+
+<script>
+        const toggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('menu');
+
+        toggle.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

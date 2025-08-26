@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos y Logros - Jaderson Lopez Matias</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul id="menu">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./about.html">Sobre mi</a></li>
+            <li><a href="./projects.html">Proyectos y logros</a></li>
+            <li><a href="./contact.html">Contacto</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title">Logros</h2>
+  <section class="projects-container">
+    <article class="project-card logro">
+      <h2>Dreamers & Makers</h2>
+      <p>Actualmente estoy en la <strong>segunda fase</strong> de <em>Dreamers & Makers</em>, un programa que impulsa jóvenes con ideas transformadoras.</p>
+    </article>
+  </section>
+
+  <!-- Sección de Proyectos -->
+  <h2 class="section-title">Proyectos</h2>
+  <section class="projects-container">
+    <article class="project-card proyecto">
+      <h2>Casa de la Amazonía</h2>
+      <p>Estoy desarrollando el proyecto de la <strong>Casa de la Amazonía</strong>, una iniciativa ecoturística y comunitaria que busca fortalecer el turismo sostenible en el cabildo indígena Monaya Buinaima.</p>
+    </article>
+  </section>
+    </main>
+
+    <footer>
+    <p>&copy; 2025 Jaderson López Matias. Todos los derechos reservados.</p>
+    
+    <aside class="socials">
+        <a href="https://www.facebook.com/JadersonLopez12" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/jadersonlopez_/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/jadersonlopezmatias/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Jadlopez" target="_blank"><i class="fab fa-github"></i></a>
+    </aside>
+</footer>
+
+<script>
+        const toggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('menu');
+
+        toggle.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

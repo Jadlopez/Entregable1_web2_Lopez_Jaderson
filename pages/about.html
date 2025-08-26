@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mí - Jaderson López Matias</title>
+    <link rel="stylesheet" href="../css/styles.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        <ul id="menu">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./about.html">Sobre mi</a></li>
+            <li><a href="./projects.html">Proyectos y logros</a></li>
+            <li><a href="./contact.html">Contacto</a></li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="about">
+            <h1>Sobre mí</h1>
+            <article class="about-content">
+                <img src="../img/fotojardin.jpg" alt="Jaderson en un jardín">
+                
+                <div class="about-text">
+                     <p>
+                        Soy <strong>Jaderson López Matias</strong>, estudiante de <strong>Ingeniería de Sistemas</strong> en la Universidad de la Amazonia.  
+                     Nací en Paujil y actualmente vivo en Florencia, Caquetá. 
+                    </p>
+                    <p>
+                        Me apasiona la <strong>tecnología</strong>, la <strong>innovación</strong> y el <strong>liderazgo</strong> con propósito social.  
+                        Sueño con transformar la educación y generar oportunidades en mi comunidad y en todo el país.  
+                    </p>
+                    <p>
+                        En mi tiempo libre disfruto de la <strong>calistenia</strong>, la <strong>meditación</strong> y escribir reflexiones que me conectan con mi visión de vida.  
+                    </p>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer>
+    <p>&copy; 2025 Jaderson López Matias. Todos los derechos reservados.</p>
+    
+    <aside class="socials">
+        <a href="https://www.facebook.com/JadersonLopez12" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/jadersonlopez_/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/jadersonlopezmatias/" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Jadlopez" target="_blank"><i class="fab fa-github"></i></a>
+    </aside>
+</footer>
+
+<script>
+        const toggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('menu');
+
+        toggle.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
